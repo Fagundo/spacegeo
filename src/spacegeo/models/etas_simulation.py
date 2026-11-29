@@ -65,7 +65,10 @@ class EtasSimulator:
         dm = parents["m"] - s.m0
         counts = rng.poisson(p.a * np.exp(p.alpha * dm))
         idx = np.repeat(np.arange(dm.size), counts)
-        dt = p.c * ((1 - rng.uniform(size=idx.size)) ** (1 / (1 - p.p)) - 1)
+        # With p near 1 the inverse-CDF power overflows to inf for rare draws;
+        # those land past t_max_days and are dropped below.
+        with np.errstate(over="ignore"):
+            dt = p.c * ((1 - rng.uniform(size=idx.size)) ** (1 / (1 - p.p)) - 1)
         v = (1 - rng.uniform(size=idx.size)) ** (1 / (1 - p.q)) - 1
         r = np.sqrt(p.d * np.exp(p.gamma * dm[idx]) * v)
         lat, lon = destination_point(

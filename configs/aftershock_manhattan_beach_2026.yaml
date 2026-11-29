@@ -1,0 +1,30 @@
+# Operational ETAS aftershock forecast for the 2026-11-28 M5.0 Manhattan Beach
+# (offshore Santa Monica Bay) sequence. Not an experiment: nothing is scored.
+# Run: uv run python scripts/aftershock_forecast.py
+#
+# Region and m0 follow configs/m3_subregions.yaml (california, complete to M3.0).
+# Fit on 2000-2025 only; the 2026 test span is used as history (conditioning),
+# never to fit. Mainshock location is approximate (USGS: ~6 km WSW of
+# Manhattan Beach); it only sets the centre of the forecast circle.
+catalog: data/catalog/comcat_M2.5_california_baja
+region:
+  name: california
+  boxes:
+    - {lat_min_deg: 32.5, lat_max_deg: 39, lon_min_deg: -126, lon_max_deg: -114}
+m0: 3.0
+fit_start: "2000-01-01T00:00:00Z"
+fit_end: "2026-01-01T00:00:00Z"
+t_max_days: 365
+r_max_km: 300
+burn_in_days: 365
+mainshock:
+  name: manhattan_beach_2026
+  time: "2026-11-28T17:30:00Z"
+  lat_deg: 33.86
+  lon_deg: -118.48
+  mag: 5.0
+radius_km: 50
+horizons_days: [1, 7, 30, 365]
+magnitudes: [3.0, 4.0, 5.0, 6.0]
+n_simulations: 5000
+seed: 0
