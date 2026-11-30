@@ -172,5 +172,17 @@
     "filename": "2026.csv.gz",
     "sha256": "79d016216e55aefdc6997f4539788e114f693afd7de7d4b3cb03dafcf9548f92",
     "retrieved_at": "2026-11-24T02:47:33.557495+00:00"
+  },
+  {
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&eventtype=earthquake&orderby=time-asc&starttime=2025-01-01T00%3A00%3A00&endtime=2025-04-01T00%3A00%3A00&minmagnitude=2.5&limit=20000&minlatitude=50&maxlatitude=65&minlongitude=165&maxlongitude=225",
+    "filename": "2025.csv.gz",
+    "sha256": "ba194a260d083d1763b91a52fb53bb4ca2049d56709a8eac0f3eff36bf58909d",
+    "retrieved_at": "2026-11-30T16:44:13.248705+00:00"
+  },
+  {
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&eventtype=earthquake&orderby=time-asc&starttime=2026-01-01T00%3A00%3A00&endtime=2026-04-01T00%3A00%3A00&minmagnitude=2.5&limit=20000&minlatitude=50&maxlatitude=65&minlongitude=165&maxlongitude=225",
+    "filename": "2026.csv.gz",
+    "sha256": "dcb6b48ebd27387912998d5ed7a09d5ee44ee342a08543224f295f50a57f06e5",
+    "retrieved_at": "2026-11-30T16:44:16.472731+00:00"
   }
 ]
