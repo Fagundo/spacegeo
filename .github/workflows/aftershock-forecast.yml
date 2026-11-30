@@ -1,0 +1,66 @@
+name: Aftershock forecast
+
+# Refreshes the California M2.5 ComCat archive on the runner, refits ETAS and
+# simulates the configured sequence from the time of the run. Results go to the
+# job summary and a run artifact; nothing is committed (catalog commits belong
+# to the weekly-scan workflow).
+
+on:
+  workflow_dispatch:
+    inputs:
+      config:
+        description: "Forecast config"
+        default: configs/aftershock_manhattan_beach_2026.yaml
+      as_of:
+        description: "Forecast start, UTC (blank = now)"
+        default: ""
+  push:
+    branches: [aftershock-forecast]
+    paths:
+      - "configs/aftershock_*.yaml"
+      - "scripts/aftershock_forecast.py"
+      - "src/spacegeo/monitoring/aftershock_forecast.py"
+      - "src/spacegeo/models/conditional_etas_simulation.py"
+      - ".github/workflows/aftershock-forecast.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: aftershock-forecast
+  cancel-in-progress: false
+
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      CONFIG: ${{ inputs.config || 'configs/aftershock_manhattan_beach_2026.yaml' }}
+      AS_OF: ${{ inputs.as_of }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: uv sync
+      - name: Refresh California catalog
+        run: uv run python scripts/update_catalog.py --only comcat_M2.5_california_baja
+      - name: Forecast
+        run: |
+          if [ -n "$AS_OF" ]; then
+            uv run python scripts/aftershock_forecast.py --config "$CONFIG" --as-of "$AS_OF"
+          else
+            uv run python scripts/aftershock_forecast.py --config "$CONFIG"
+          fi
+      - name: Job summary
+        if: always()
+        run: |
+          report=$(ls -t runs/*_aftershock_*/forecast.md 2>/dev/null | head -1)
+          if [ -n "$report" ]; then cat "$report" >> "$GITHUB_STEP_SUMMARY"; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aftershock-forecast
+          path: runs/*_aftershock_*/
+          if-no-files-found: ignore
