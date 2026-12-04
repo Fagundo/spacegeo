@@ -160,5 +160,11 @@
     "filename": "2026.csv.gz",
     "sha256": "cf36a876344cdfd346ff69ac4b6a3a5bdaa33f4dc720635c8376c090b27d1865",
     "retrieved_at": "2026-11-24T20:18:56.183825+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=frn/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2026-01-01T00:00:00Z&stop=2026-02-01T00:00:00Z&format=csv",
+    "filename": "2026.csv.gz",
+    "sha256": "0e2211a28684a7c169899a43d740a97a812e23778055a9f934a03db0b267fd46",
+    "retrieved_at": "2026-12-04T07:26:53.913716+00:00"
   }
 ]

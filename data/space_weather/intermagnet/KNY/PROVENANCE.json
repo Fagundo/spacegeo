@@ -1,0 +1,158 @@
+[
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2001-01-01T00:00:00Z&stop=2001-02-01T00:00:00Z&format=csv",
+    "filename": "2001.csv.gz",
+    "sha256": "0e1bdd6362a97d20cacdabee7c106fad9447fb0c8557bb7f5a461c5143bf1e8b",
+    "retrieved_at": "2026-12-04T07:46:32.094516+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2002-01-01T00:00:00Z&stop=2002-02-01T00:00:00Z&format=csv",
+    "filename": "2002.csv.gz",
+    "sha256": "eb60df64c7aa78bd9c216a04cca725342463199cf9be477a93b8a68396fb4a08",
+    "retrieved_at": "2026-12-04T07:47:13.312501+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2003-01-01T00:00:00Z&stop=2003-02-01T00:00:00Z&format=csv",
+    "filename": "2003.csv.gz",
+    "sha256": "11c597e219ed42474eb56de1300c9f5db75a6bd73ff915300253037a90ab228e",
+    "retrieved_at": "2026-12-04T07:47:48.470999+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2004-01-01T00:00:00Z&stop=2004-02-01T00:00:00Z&format=csv",
+    "filename": "2004.csv.gz",
+    "sha256": "a949091a4775f37ef30ce7b73c84e3987958148755f2c328172bb6b75a8cd4a4",
+    "retrieved_at": "2026-12-04T07:48:27.935188+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2005-01-01T00:00:00Z&stop=2005-02-01T00:00:00Z&format=csv",
+    "filename": "2005.csv.gz",
+    "sha256": "5a1237f3ab60dacfaea994cd6f080142932cdc0e42e97955994591f515eb6064",
+    "retrieved_at": "2026-12-04T07:49:06.883111+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2006-01-01T00:00:00Z&stop=2006-02-01T00:00:00Z&format=csv",
+    "filename": "2006.csv.gz",
+    "sha256": "49a278607834c173439301ba63c6ae702a1853a4f841d3b2202673c6dff35e9e",
+    "retrieved_at": "2026-12-04T07:49:44.370619+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2007-01-01T00:00:00Z&stop=2007-02-01T00:00:00Z&format=csv",
+    "filename": "2007.csv.gz",
+    "sha256": "770e10a9eeafe33e13f6d845b0a907f3b7b849976f85e63dc42f1a5472ba7b7f",
+    "retrieved_at": "2026-12-04T07:50:22.537422+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2008-01-01T00:00:00Z&stop=2008-02-01T00:00:00Z&format=csv",
+    "filename": "2008.csv.gz",
+    "sha256": "35280e1886a3d550f1179aaa93ab5027dcd68a588d226c52b3cc2efe7e3469a7",
+    "retrieved_at": "2026-12-04T07:50:57.314209+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2009-01-01T00:00:00Z&stop=2009-02-01T00:00:00Z&format=csv",
+    "filename": "2009.csv.gz",
+    "sha256": "4ba98759c266b3c0b893ae0881c7fdc967e3c56240d798d2b485ac5e376071be",
+    "retrieved_at": "2026-12-04T07:51:34.245448+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2010-01-01T00:00:00Z&stop=2010-02-01T00:00:00Z&format=csv",
+    "filename": "2010.csv.gz",
+    "sha256": "49e98229bd53e3d1f92075c093c628211343e5eb545f242c3fa381c31142d4c3",
+    "retrieved_at": "2026-12-04T07:52:11.243723+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2011-01-01T00:00:00Z&stop=2011-02-01T00:00:00Z&format=csv",
+    "filename": "2011.csv.gz",
+    "sha256": "7ef58a7bf8f23d43a8f67e903a23e3992719a9b7db50a8c98e60a5589bfefae4",
+    "retrieved_at": "2026-12-04T07:52:47.627831+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2012-01-01T00:00:00Z&stop=2012-02-01T00:00:00Z&format=csv",
+    "filename": "2012.csv.gz",
+    "sha256": "4a28351a60f8687f88228988e9a4fc096568f1da9febe1469e0d4ff5e996d9f0",
+    "retrieved_at": "2026-12-04T07:53:23.397761+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2013-01-01T00:00:00Z&stop=2013-02-01T00:00:00Z&format=csv",
+    "filename": "2013.csv.gz",
+    "sha256": "07fc7260e788aea967f4d2acb4289bbd04cd2d9fc0f1243eae79dcfdba566c7c",
+    "retrieved_at": "2026-12-04T07:53:57.781755+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2014-01-01T00:00:00Z&stop=2014-02-01T00:00:00Z&format=csv",
+    "filename": "2014.csv.gz",
+    "sha256": "c0622ab36b21f35cd9aff5ed89a8c394cd8830178e5cf9cac7d3b1c6568baa3f",
+    "retrieved_at": "2026-12-04T07:54:32.191656+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2015-01-01T00:00:00Z&stop=2015-02-01T00:00:00Z&format=csv",
+    "filename": "2015.csv.gz",
+    "sha256": "b54e4b4317303e9f4f78f2529f9c520ea66ec47ff6da89c2de84a0f35133690a",
+    "retrieved_at": "2026-12-04T07:55:09.365582+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2016-01-01T00:00:00Z&stop=2016-02-01T00:00:00Z&format=csv",
+    "filename": "2016.csv.gz",
+    "sha256": "21ffed6247c2b8bf027bef5c5f27a2d82e729e5050a05358fdc434b88fb6e367",
+    "retrieved_at": "2026-12-04T07:55:44.296254+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2017-01-01T00:00:00Z&stop=2017-02-01T00:00:00Z&format=csv",
+    "filename": "2017.csv.gz",
+    "sha256": "45e39780f08ed4ca85e0e384cc78f9e0a0f8e377f274182bd9ba18e5f43b7429",
+    "retrieved_at": "2026-12-04T07:56:20.422967+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2018-01-01T00:00:00Z&stop=2018-02-01T00:00:00Z&format=csv",
+    "filename": "2018.csv.gz",
+    "sha256": "7ce799f52d8f574b70022023884e8c1ef74dfead94ab8136097cf8d8b3e492a6",
+    "retrieved_at": "2026-12-04T07:56:54.557305+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2019-01-01T00:00:00Z&stop=2019-02-01T00:00:00Z&format=csv",
+    "filename": "2019.csv.gz",
+    "sha256": "48015d383a78c150f29193fcfd8797600b76ea9b314d8cdd8d7aadab23b83469",
+    "retrieved_at": "2026-12-04T07:57:28.025173+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2020-01-01T00:00:00Z&stop=2020-02-01T00:00:00Z&format=csv",
+    "filename": "2020.csv.gz",
+    "sha256": "b9eace33a87263a9e767787bb70b75a6ba7a12015da60411eb1cf4a24eb77842",
+    "retrieved_at": "2026-12-04T07:58:05.597561+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2021-01-01T00:00:00Z&stop=2021-02-01T00:00:00Z&format=csv",
+    "filename": "2021.csv.gz",
+    "sha256": "fce7a783226bd1dc30ad6da4f876a80a0a0d0b6c866a7387e9e097901bccdc2c",
+    "retrieved_at": "2026-12-04T07:58:39.544305+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2022-01-01T00:00:00Z&stop=2022-02-01T00:00:00Z&format=csv",
+    "filename": "2022.csv.gz",
+    "sha256": "bf4ec8365671d0015c83a34512b9f527cc5da284a5c707a1c9b55108a164fa8d",
+    "retrieved_at": "2026-12-04T07:59:12.658740+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2023-01-01T00:00:00Z&stop=2023-02-01T00:00:00Z&format=csv",
+    "filename": "2023.csv.gz",
+    "sha256": "b9668a35e7c13b3147da82a2e4658f99bd8576346995c1e60af587110b46baa5",
+    "retrieved_at": "2026-12-04T07:59:45.700488+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2024-01-01T00:00:00Z&stop=2024-02-01T00:00:00Z&format=csv",
+    "filename": "2024.csv.gz",
+    "sha256": "729af2faad9a9970426a93859d5891484502852268f44fcec6ff00eb2c37e99f",
+    "retrieved_at": "2026-12-04T08:00:16.924688+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2025-01-01T00:00:00Z&stop=2025-02-01T00:00:00Z&format=csv",
+    "filename": "2025.csv.gz",
+    "sha256": "9602007afb5e4a7e35316fc1c5c4aea9ffedea441594ef68e02e3623980c1d7a",
+    "retrieved_at": "2026-12-04T08:00:48.402126+00:00"
+  },
+  {
+    "url": "https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?dataset=kny/best-avail/PT1M/xyzf&parameters=Field_Vector&start=2026-01-01T00:00:00Z&stop=2026-02-01T00:00:00Z&format=csv",
+    "filename": "2026.csv.gz",
+    "sha256": "aed2d8a47fdd978d5aedc3a0f6acff679bd1c819f74b416aed8f4889dcbece94",
+    "retrieved_at": "2026-12-04T08:01:19.477368+00:00"
+  }
+]
